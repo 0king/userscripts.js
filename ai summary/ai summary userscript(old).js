@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         AI Webpage Summarize
+// @name         AI Webpage Summarize (CAp)
 // @namespace    vm-ai-summarizer
 // @version      1.0
 // @description  Summarize webpage using AI (gemini, chatgpt, etc)
